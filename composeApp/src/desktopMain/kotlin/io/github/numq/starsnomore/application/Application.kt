@@ -49,13 +49,14 @@ fun main() {
             WindowDecoration(
                 isDarkTheme = isDarkTheme,
                 setIsDarkTheme = setIsDarkTheme,
+                title = APP_NAME,
                 initialWindowSize = minimumWindowSize,
                 minimumWindowSize = minimumWindowSize,
                 windowDecorationColors = WindowDecorationColors(switchSchemeButton = { Color.Unspecified }),
-                title = {
+                titleContent = {
                     Text(APP_NAME, color = MaterialTheme.colorScheme.primary)
                 },
-                controls = {
+                controlsContent = {
                     TooltipArea(tooltip = {
                         Card {
                             Box(modifier = Modifier.padding(4.dp), contentAlignment = Alignment.Center) {
@@ -72,7 +73,7 @@ fun main() {
                         }
                     }
                 },
-                content = {
+                windowContent = {
                     NavigationView(feature = koinInject())
                 })
         }
