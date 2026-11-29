@@ -24,7 +24,7 @@ internal class GitHubProjectService(
         const val ENDPOINT_CLONES = "traffic/clones"
         const val ENDPOINT_VIEWS = "traffic/views"
         const val TYPE = "owner"
-        const val PER_PAGE = 30
+        const val PER_PAGE = 100
         const val PAGE = 1
         const val SORT = "pushed"
         const val DIRECTION = "desc"
